@@ -1,0 +1,148 @@
+variable,code,system,name
+Q90_diagnosis,Q90,ICD-10,Down syndrome
+N03AA02_childmed,N03AA02,ATC,Phenobarbital
+P91_diagnosis,P91,ICD-10,Other disturbances of cerebral status of newborn
+Z01_diagnosis,Z01,ICD-10,Other special examinations and investigations of persons without complaint or reported diagnosis
+P52_diagnosis,P52,ICD-10,Intracranial nontraumatic haemorrhage of fetus and newborn
+P94_diagnosis,P94,ICD-10,Disorders of muscle tone of newborn
+Q87_diagnosis,Q87,ICD-10,Other specified congenital malformation syndromes affecting multiple systems
+Q04_diagnosis,Q04,ICD-10,Other congenital malformations of brain
+Q17_diagnosis,Q17,ICD-10,Other congenital malformations of ear
+P70_diagnosis,P70,ICD-10,Transitory disorders of carbohydrate metabolism specific to fetus and newborn
+A10AB01_childmed,A10AB01,ATC,Insulin (human)
+N03A_mom,N03A,ATC,Antiepileptics
+Q20_diagnosis,Q20,ICD-10,Congenital malformations of cardiac chambers and connections
+Z23_diagnosis,Z23,ICD-10,Need for immunization against single bacterial diseases
+Z50_diagnosis,Z50,ICD-10,Care involving use of rehabilitation procedures
+F98_diagnosis,F98,ICD-10,Other behavioural and emotional disorders with onset usually occurring in childhood and adolescence
+Q62_diagnosis,Q62,ICD-10,Congenital obstructive defects of renal pelvis and congenital malformations of ureter
+Z31_diagnosis,Z31,ICD-10,Procreative management
+P02_diagnosis,P02,ICD-10,"Fetus and newborn affected by complications of placenta, cord and membranes"
+P05_diagnosis,P05,ICD-10,Slow fetal growth and fetal malnutrition
+Q25_diagnosis,Q25,ICD-10,Congenital malformations of great arteries
+Q66_diagnosis,Q66,ICD-10,Congenital deformities of feet
+N03AX14_childmed,N03AX14,ATC,Levetiracetam
+P77_diagnosis,P77,ICD-10,Necrotizing enterocolitis of fetus and newborn
+Q89_diagnosis,Q89,ICD-10,"Other congenital malformations, not elsewhere classified"
+P54_diagnosis,P54,ICD-10,Other neonatal haemorrhages
+Q26_diagnosis,Q26,ICD-10,Congenital malformations of great veins
+Q82_diagnosis,Q82,ICD-10,Other congenital malformations of skin
+N05CD08_childmed,N05CD08,ATC,Midazolam
+H35_diagnosis,H35,ICD-10,Other retinal disorders
+Z60_diagnosis,Z60,ICD-10,Problems related to social environment
+P74_diagnosis,P74,ICD-10,Other transitory neonatal electrolyte and metabolic disturbances
+Z63_diagnosis,Z63,ICD-10,"Other problems related to primary support group, including family circumstances"
+Q65_diagnosis,Q65,ICD-10,Congenital deformities of hip
+P61_diagnosis,P61,ICD-10,Other perinatal haematological disorders
+Q35_diagnosis,Q35,ICD-10,Cleft palate
+J06_diagnosis,J06,ICD-10,Acute upper respiratory infections of multiple and unspecified sites
+Z76_diagnosis,Z76,ICD-10,Persons encountering health services in other circumstances
+C01EB16_childmed,C01EB16,ATC,Ibuprofen
+Q21_diagnosis,Q21,ICD-10,Congenital malformations of cardiac septa
+P76_diagnosis,P76,ICD-10,Other intestinal obstruction of newborn
+Q37_diagnosis,Q37,ICD-10,Cleft palate with cleft lip
+I49_diagnosis,I49,ICD-10,Other cardiac arrhythmias
+N05B_mom,N05B,ATC,Anxiolytics
+Q54_diagnosis,Q54,ICD-10,Hypospadias
+Q39_diagnosis,Q39,ICD-10,Congenital malformations of oesophagus
+Q24_diagnosis,Q24,ICD-10,Other congenital malformations of heart
+P04_diagnosis,P04,ICD-10,Fetus and newborn affected by noxious influences transmitted via placenta or breast milk
+N02AB03_childmed,N02AB03,ATC,Fentanyl
+Q43_diagnosis,Q43,ICD-10,Other congenital malformations of intestine
+N07B_mom,N07B,ATC,Drugs used in addictive disorders
+Z20_diagnosis,Z20,ICD-10,Contact with and exposure to communicable diseases
+P24_diagnosis,P24,ICD-10,Neonatal aspiration syndromes
+P14_diagnosis,P14,ICD-10,Birth injury to peripheral nervous system
+R07AA02_childmed,R07AA02,ATC,Natural phospholipids
+N05CM18_childmed,N05CM18,ATC,Dexmedetomidine
+F43_diagnosis,F43,ICD-10,"Reaction to severe stress, and adjustment disorders"
+N43_diagnosis,N43,ICD-10,Hydrocele and spermatocele
+S06_diagnosis,S06,ICD-10,Intracranial injury
+P58_diagnosis,P58,ICD-10,Neonatal jaundice due to other excessive haemolysis
+P59_diagnosis,P59,ICD-10,Neonatal jaundice from other and unspecified causes
+C01EB03_childmed,C01EB03,ATC,Indometacin
+N01AX03_childmed,N01AX03,ATC,Ketamine
+D64_diagnosis,D64,ICD-10,Other anaemias
+B34_diagnosis,B34,ICD-10,Viral infection of unspecified site
+J20_diagnosis,J20,ICD-10,Acute bronchitis
+H02AB01_mom,H02AB01,ATC,Betamethasone
+P22_diagnosis,P22,ICD-10,Respiratory distress of newborn
+P07_diagnosis,P07,ICD-10,"Disorders related to short gestation and low birth weight, not elsewhere classified"
+Z00_diagnosis,Z00,ICD-10,General examination and investigation of persons without complaint and reported diagnosis
+Q61_diagnosis,Q61,ICD-10,Cystic kidney disease
+K40_diagnosis,K40,ICD-10,Inguinal hernia
+Z13_diagnosis,Z13,ICD-10,Special screening examination for other diseases and disorders
+K52_diagnosis,K52,ICD-10,Other noninfective gastroenteritis and colitis
+P50_diagnosis,P50,ICD-10,Fetal blood loss
+P01_diagnosis,P01,ICD-10,Fetus and newborn affected by maternal complications of pregnancy
+P20_diagnosis,P20,ICD-10,Intrauterine hypoxia
+H02AB02_childmed,H02AB02,ATC,Dexamethasone
+H02AB02_mom,H02AB02,ATC,Dexamethasone
+K59_diagnosis,K59,ICD-10,Other functional intestinal disorders
+Q40_diagnosis,Q40,ICD-10,Other congenital malformations of upper alimentary tract
+J00_diagnosis,J00,ICD-10,Acute nasopharyngitis [common cold]
+P15_diagnosis,P15,ICD-10,Other birth injuries
+Z04_diagnosis,Z04,ICD-10,Examination and observation for other reasons
+Q53_diagnosis,Q53,ICD-10,Undescended testicle
+N05C_mom,N05C,ATC,Hypnotics and sedatives
+P96_diagnosis,P96,ICD-10,Other conditions originating in the perinatal period
+H66_diagnosis,H66,ICD-10,Suppurative and unspecified otitis media
+Z38_diagnosis,Z38,ICD-10,Liveborn infants according to place of birth
+N06C_mom,N06C,ATC,Psycholeptics and psychoanaleptics in combination
+N06B_mom,N06B,ATC,"Psychostimulants, agents used for adhd and nootropics"
+N10_diagnosis,N10,ICD-10,Acute tubulo-interstitial nephritis
+Q41_diagnosis,Q41,ICD-10,"Congenital absence, atresia and stenosis of small intestine"
+K42_diagnosis,K42,ICD-10,Umbilical hernia
+Q70_diagnosis,Q70,ICD-10,Syndactyly
+N02AA01_childmed,N02AA01,ATC,Morphine
+P13_diagnosis,P13,ICD-10,Birth injury to skeleton
+P29_diagnosis,P29,ICD-10,Cardiovascular disorders originating in the perinatal period
+I47_diagnosis,I47,ICD-10,Paroxysmal tachycardia
+P27_diagnosis,P27,ICD-10,Chronic respiratory disease originating in the perinatal period
+N05BA06_childmed,N05BA06,ATC,Lorazepam
+N06BC01_childmed,N06BC01,ATC,Caffeine
+A41_diagnosis,A41,ICD-10,Other sepsis
+P78_diagnosis,P78,ICD-10,Other perinatal digestive system disorders
+P03_diagnosis,P03,ICD-10,Fetus and newborn affected by other complications of labour and delivery
+A10AB05_childmed,A10AB05,ATC,Insulin aspart
+B25_diagnosis,B25,ICD-10,Cytomegaloviral disease
+J21_diagnosis,J21,ICD-10,Acute bronchiolitis
+P39_diagnosis,P39,ICD-10,Other infections specific to the perinatal period
+Z03_diagnosis,Z03,ICD-10,"Medical observation and evaluation for suspected diseases and conditions, ruled out"
+N05A_mom,N05A,ATC,Antipsychotics
+A09_diagnosis,A09,ICD-10,Other gastroenteritis and colitis of infectious and unspecified origin
+P80_diagnosis,P80,ICD-10,Hypothermia of newborn
+Q31_diagnosis,Q31,ICD-10,Congenital malformations of larynx
+Z87_diagnosis,Z87,ICD-10,Personal history of other diseases and conditions
+P21_diagnosis,P21,ICD-10,Birth asphyxia
+D18_diagnosis,D18,ICD-10,"Haemangioma and lymphangioma, any site"
+P55_diagnosis,P55,ICD-10,Haemolytic disease of fetus and newborn
+Q38_diagnosis,Q38,ICD-10,"Other congenital malformations of tongue, mouth and pharynx"
+P90_diagnosis,P90,ICD-10,Convulsions of newborn
+L20_diagnosis,L20,ICD-10,Atopic dermatitis
+L30_diagnosis,L30,ICD-10,Other dermatitis
+N06A_mom,N06A,ATC,Antidepressants
+Q42_diagnosis,Q42,ICD-10,"Congenital absence, atresia and stenosis of large intestine"
+Q64_diagnosis,Q64,ICD-10,Other congenital malformations of urinary system
+Q33_diagnosis,Q33,ICD-10,Congenital malformations of lung
+P12_diagnosis,P12,ICD-10,Birth injury to scalp
+P92_diagnosis,P92,ICD-10,Feeding problems of newborn
+H02AB09_childmed,H02AB09,ATC,Hydrocortisone
+Q69_diagnosis,Q69,ICD-10,Polydactyly
+P28_diagnosis,P28,ICD-10,Other respiratory conditions originating in the perinatal period
+Z71_diagnosis,Z71,ICD-10,"Persons encountering health services for other counselling and medical advice, not elsewhere classified"
+P36_diagnosis,P36,ICD-10,Bacterial sepsis of newborn
+K21_diagnosis,K21,ICD-10,Gastro-oesophageal reflux disease
+L01_diagnosis,L01,ICD-10,Impetigo
+P00_diagnosis,P00,ICD-10,Fetus and newborn affected by maternal conditions that may be unrelated to present pregnancy
+P83_diagnosis,P83,ICD-10,Other conditions of integument specific to fetus and newborn
+J10_diagnosis,J10,ICD-10,Influenza due to identified seasonal influenza virus
+J18_diagnosis,J18,ICD-10,"Pneumonia, organism unspecified"
+P08_diagnosis,P08,ICD-10,Disorders related to long gestation and high birth weight
+Z81_diagnosis,Z81,ICD-10,Family history of mental and behavioural disorders
+Q23_diagnosis,Q23,ICD-10,Congenital malformations of aortic and mitral valves
+Q22_diagnosis,Q22,ICD-10,Congenital malformations of pulmonary and tricuspid valves
+R03BA_childmed,R03BA,ATC,Glucocorticoids
+H10_diagnosis,H10,ICD-10,Conjunctivitis
+P25_diagnosis,P25,ICD-10,Interstitial emphysema and related conditions originating in the perinatal period
+Q79_diagnosis,Q79,ICD-10,"Congenital malformations of the musculoskeletal system, not elsewhere classified"

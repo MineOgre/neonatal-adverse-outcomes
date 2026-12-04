@@ -1,0 +1,15 @@
+# Versions with which the reported results were produced (Python 3.10)
+torch==2.1.2          # CUDA 12.1 build on the GPU machine
+scikit-learn==1.5.1
+xgboost==1.5.2
+optuna==5.0.0
+numpy==1.23.5
+pandas==1.5.3
+scipy==1.11.0
+matplotlib==3.7.1
+joblib==1.2.0
+tables==3.10.1        # PyTables, for the .h5 files
+pyarrow==17.0.0
+Pillow                # .tif figures
+# data_processing only, laboratory steps (needs Java 11):
+# pyspark==3.3.1

@@ -1,0 +1,11 @@
+# no data, models or results in the repository
+results/
+*.h5
+*.parquet
+*.csv.gz
+*.bin
+*.joblib
+__pycache__/
+*.pyc
+.DS_Store
+.pytest_cache/

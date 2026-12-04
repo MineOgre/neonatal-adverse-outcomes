@@ -1,0 +1,56 @@
+variable,label
+lab,Laboratory
+diagnosis,Diagnoses
+childmed,Child medication
+ward,Ward stay
+growth,Growth
+mom,Maternal medication
+birth_weight_demog,Birth weight
+birth_height_demog,Birth length
+birth_head_circumference_demog,Head circumference at birth
+gestational_days_demog,Gestational age
+apgar_1min_demog,Apgar score (1 min)
+apgar_5min_demog,Apgar score (5 min)
+apgar_10min_demog,Apgar score (10 min)
+gender_code_demog,Gender
+delivery_type_code_demog,Delivery type
+number_of_fetuses_demog,Number of fetuses
+N03AA02_childmed + S -Fenob_lab,Phenobarbital (medication + serum level)
+N03AA02_childmed,Phenobarbital
+N03AX14_childmed,Levetiracetam
+N05B_mom,Maternal anxiolytics (N05B)
+S -Fenob_lab,Phenobarbital (serum)
+in_hospital_ward,Treatment time in hospital (days)
+weight_growth,Weight
+BMI_growth,BMI
+E -RDW_lab,Red cell distribution width (RDW)
+E -MCHC_lab,E-MCHC
+E -MCH_lab,E-MCH
+B -HKR_lab,Haematocrit (B-HKR)
+B -Trom_lab,Platelets (B-Trom)
+B -Leuk_lab,Leukocytes (B-Leuk)
+B -Eryt_lab,Erythrocytes (B-Eryt)
+S -Insu_lab,Insulin (serum)
+S -Korsol_lab,Cortisol (serum)
+S -S100_lab,S100B protein (serum)
+uS-TSH_lab,uS-TSH
+uA-pO2_lab,uA-pO2
+uA-pCO2_lab,uA-pCO2
+uA-pH_lab,uA-pH
+uA-Be_lab,uA-BE
+uA-HCO3-St_lab,uA-HCO3 (standard)
+aB-Be_lab,aB-BE
+cB-pCO2_lab,cB-pCO2
+cB-HCO3-St_lab,cB-HCO3 (standard)
+P02_diagnosis,"Placenta, cord or membrane complications (P02)"
+P21_diagnosis,Birth asphyxia (P21)
+P28_diagnosis,Other respiratory conditions of newborn (P28)
+P50_diagnosis,Fetal blood loss (P50)
+P52_diagnosis,Intracranial haemorrhage of newborn (P52)
+P70_diagnosis,Transitory disorders of carbohydrate metabolism (P70)
+P91_diagnosis,Other disturbances of cerebral status of newborn (P91)
+Q21_diagnosis,Congenital malformations of cardiac septa (Q21)
+Q62_diagnosis,Congenital obstructive defects of renal pelvis / ureter (Q62)
+Q90_diagnosis,Chromosomal abnormalities (Q90)
+Z01_diagnosis,Encounters for examinations or investigations (Z01)
+Z31_diagnosis,Procreative management (Z31)
